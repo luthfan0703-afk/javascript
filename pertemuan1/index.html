@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar Java script di DuniaIlkom</title>
+  </head>
+  <body>
+    <h1>Belajar Java script</h1>
+    <p>saya sedang belajar Java Script di DuniaIlkom</p>
+    klik tombol di bawah ini untuk menambahkan kalimat baru:
+    <button id="tombol" onclick="tambahsemangat()">semangat....!!</button>
+    <div id="div_semangat"></div>
+    <script>
+      // tempat code js
+      function tambahsemangat() {
+        let a = document.getElementById("div_semangat");
+        a.innerHTML += "<p>sedang belajar Java Script, semangat...!!</p>";
+      }
+      alert("Selamat datang di DuniaIlkom");
+    </script>
+  </body>
+</html>
